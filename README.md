@@ -103,6 +103,7 @@ Baccalaureate — Science Series D (2016–2017)
 - Data Visualization and Dashboards with Excel and Cognos
 - Scientific Writing
 - EF SET English Certificate — B1 Intermediate
+- Cisco Data Analytics Essentials
 
 🌍 Languages
 
