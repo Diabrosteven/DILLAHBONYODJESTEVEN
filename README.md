@@ -83,31 +83,6 @@ Cybersecurity & Machine Learning Research — CYCOM AI
 - Research on proactive cyber defense using selective Machine Learning techniques.
 - Development of an intrusion detection system for a banking environment.
 
-🚀 Featured Projects
-
-1. Fuel Monitoring & Data Analysis
-Technologies: Python, Pandas, Excel
-
-Operational data analysis and fuel monitoring solution focused on:
-- Fuel stock monitoring.
-- Actual versus theoretical consumption analysis.
-- Delivery estimation.
-- Operational indicators and anomaly detection.
-
-2. Proactive Cyber Defense
-Technologies: Python, Machine Learning, Scikit-learn, CIC-IDS2017
-
-Research project focused on:
-- Network intrusion detection.
-- Machine Learning-based threat classification.
-- Early threat detection and proactive response.
-
-3. Data Analysis & Business Intelligence
-**Technologies:** Python, SQL, Excel, Power BI, Tableau
-
-Data exploration, processing, visualization, and business reporting.
-
----
 
 🎓 Education
 
